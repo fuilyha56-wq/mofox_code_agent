@@ -1,0 +1,41 @@
+{
+    "name": "mofox_code_agent",
+    "version": "0.7.0",
+    "description": "Neo-MoFox 多模态代码执行与计算机自主操控智能体",
+    "author": "coco",
+    "dependencies": {
+        "plugins": [],
+        "components": []
+    },
+    "include": [
+        {
+            "component_type": "command",
+            "component_name": "code",
+            "dependencies": [],
+            "enabled": true
+        },
+        {
+            "component_type": "agent",
+            "component_name": "mofox_code",
+            "dependencies": [],
+            "enabled": true
+        }
+    ],
+    "entry_point": "plugin.py",
+    "min_core_version": "1.0.0",
+    "python_dependencies": [
+        "pyautogui>=0.9.54",
+        "pyperclip>=1.8.2",
+        "mss>=9.0.0",
+        "pillow>=10.0.0",
+        "playwright>=1.40.0"
+    ],
+    "dependencies_required": true,
+    "display_name": "mofox_code_agent",
+    "categories": [
+        "tool"
+    ],
+    "tags": [
+        "agent"
+    ]
+}
